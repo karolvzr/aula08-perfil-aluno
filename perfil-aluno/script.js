@@ -1,0 +1,1 @@
+alert('Página de Exercícios a seguir!');
